@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12/4–12/5 青埔親子兩日遊｜Sam 一家</title>
+<style>
+  :root{
+    --ink:#1f2937; --bg:#f6f7fb; --card:#ffffff;
+    --blue:#2563eb; --blue-soft:#e0ecff;
+    --orange:#ea8a1a; --orange-soft:#fff2dd;
+    --green:#16a34a; --green-soft:#e3f6e8;
+    --red:#dc2626; --line:#e5e7eb;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; font-size:17px;}
+  .wrap{max-width:960px; margin:0 auto; padding:18px 14px 60px;}
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb); color:#fff; border-radius:18px; padding:26px 24px; margin-bottom:16px;}
+  header h1{font-size:30px; letter-spacing:1px;}
+  header .sub{margin-top:8px; font-size:16px; opacity:.92;}
+  header .chips{margin-top:14px; display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35); padding:4px 14px; border-radius:999px; font-size:15px;}
+  .tabs{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px;}
+  .tab-btn{flex:1 1 auto; min-width:130px; padding:13px 10px; font-size:17px; font-weight:700; border:2px solid var(--line); border-radius:12px; background:#fff; color:#555; cursor:pointer;}
+  .tab-btn.active{background:var(--blue); border-color:var(--blue); color:#fff;}
+  .panel{display:none;}
+  .panel.active{display:block; animation:fade .25s ease;}
+  @keyframes fade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:none;}}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-bottom:14px; box-shadow:0 1px 3px rgba(0,0,0,.05);}
+  .card h2{font-size:21px; margin-bottom:10px;}
+  .card h2 .tag{font-size:13px; font-weight:700; vertical-align:middle; margin-left:8px; padding:2px 10px; border-radius:999px;}
+  .tag-blue{background:var(--blue-soft); color:var(--blue);}
+  .tag-orange{background:var(--orange-soft); color:#b45309;}
+  .tag-green{background:var(--green-soft); color:var(--green);}
+  .tag-red{background:#fee2e2; color:var(--red);}
+  table{width:100%; border-collapse:collapse; font-size:16px;}
+  th,td{padding:10px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top;}
+  th{background:#f1f5f9; font-size:15px; white-space:nowrap;}
+  .time{font-weight:700; color:var(--blue); white-space:nowrap;}
+  .note{background:#fffbeb; border-left:4px solid var(--orange); padding:10px 14px; border-radius:8px; font-size:15.5px; margin-top:12px;}
+  .kmu{color:#6b7280; font-size:14.5px;}
+  ul.check{list-style:none;}
+  ul.check li{padding:7px 0 7px 34px; position:relative; border-bottom:1px dashed var(--line);}
+  ul.check li::before{content:"☐"; position:absolute; left:4px; color:var(--blue); font-size:19px;}
+  .stars{color:#f59e0b; letter-spacing:2px;}
+  .footer{margin-top:22px; color:#9ca3af; font-size:14px; text-align:center;}
+  a{color:var(--blue);}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  @media(max-width:680px){.grid2{grid-template-columns:1fr;} header h1{font-size:24px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🚗 青埔親子兩日遊（12/4–12/5）</h1>
+  <div class="sub">中和景平路 111 號 ➜ 桃園青埔｜兩天一夜・自駕・帶 2 歲寶貝</div>
+  <div class="chips">
+    <span class="chip">🏨 和陽行館（18:00 後入住）</span>
+    <span class="chip">🚗 車程約 50–70 分鐘（約 45 公里）</span>
+    <span class="chip">🧒 全程以 2 歲幼兒節奏安排</span>
+  </div>
+</header>
+
+<div class="tabs">
+  <button class="tab-btn active" onclick="showTab(0)">📅 Day 1（12/4 五）</button>
+  <button class="tab-btn" onclick="showTab(1)">📅 Day 2（12/5 六）</button>
+  <button class="tab-btn" onclick="showTab(2)">🍼 親子餐廳</button>
+  <button class="tab-btn" onclick="showTab(3)">🛝 -play-雨天備案</button>
+  <button class="tab-btn" onclick="showTab(4)">✅ 檢查清單</button>
+</div>
+
+<!-- ============ DAY 1 ============ -->
+<div class="panel active" id="p0">
+  <div class="card">
+    <h2>Day 1：出發 ➜ 午餐 ➜ 公園放電 ➜ 入住 <span class="tag tag-blue">12/4 週五</span></h2>
+    <table>
+      <tr><th>時間</th><th>行程</th><th>說明</th></tr>
+      <tr>
+        <td class="time">12:00</td>
+        <td>中和景平路 111 號出發</td>
+        <td>台65 快速道路 ➜ 國3 ➜ 國1 或台1，導航設「和陽行館」（桃園市大園區領航南路四段303號，A17領航站步行約7分鐘）。週五午後的車流還算平順，<b>預留約 60–70 分鐘</b>。</td>
+      </tr>
+      <tr>
+        <td class="time">13:10</td>
+        <td>☕ 中途補給（可選）</td>
+        <td>上國道前可在中和／板橋服務區或高速公路加油站停一次，讓寶貝上廁所、動一動。</td>
+      </tr>
+      <tr>
+        <td class="time">13:30</td>
+        <td>🍽 午餐：勒芙131（義大利麵・牛排風味餐）</td>
+        <td>青塘園生態公園旁，<b>親子友善標竿店</b>：兒童座椅、兒童餐具、廁所有尿布檯。先吃午餐再逛公園，動線最順。<span class="kmu">距住宿約 5 分鐘車程</span></td>
+      </tr>
+      <tr>
+        <td class="time">14:45</td>
+        <td>🌿 青塘園生態公園散步</td>
+        <td>就在餐廳旁，環湖步道平緩好推嬰兒車，看黑天鵝與水鳥，2 歲娃最容易專注的活動。</td>
+      </tr>
+      <tr>
+        <td class="time">15:30</td>
+        <td>🛝 橫山書法藝術公園（公一公園）</td>
+        <td>本行程<b>主打親子公園</b>：地景磨石子滑梯、彩色涵管隧道、共融鳥巢鞦韆、搖搖馬、碎石沙坑，全適合 2 歲；地面多軟墊，家長視線無死角。周邊有YouBike與路邊停車格。<span class="kmu">距華泰名品城步行約 10 分鐘</span></td>
+      </tr>
+      <tr>
+        <td class="time">17:15</td>
+        <td>🛍 華泰名品城小逛（備餐/買宵夜）</td>
+        <td>室內商場、有電梯與母嬰室，推車無敵；賣場買明日早餐與水果。</td>
+      </tr>
+      <tr>
+        <td class="time">18:00</td>
+        <td>🏨 和陽行館 Check-in</td>
+        <td>確認 18:00 後才能入住，時間剛好無縫銜接。房間多附浴缸，晚上給寶貝泡澡放電收尾。</td>
+      </tr>
+      <tr>
+        <td class="time">18:40</td>
+        <td>🍲 晚餐（二擇一，皆距住宿 5–10 分鐘）</td>
+        <td>① <b>超有肉涮涮屋（青埔店）</b>：推車友善、主動提供兒童座椅，桌距寬。<br>② <b>FUWA 芙蘊小食料理</b>：店內有木質遊戲區（2–6 歲友善）、兒童餐無炸物少調味、附食物剪圍兜、廁所尿布台。<i>→ 想讓娃邊吃邊玩選 ②。</i></td>
+      </tr>
+      <tr>
+        <td class="time">20:30</td>
+        <td>回館洗澡、睡覺</td>
+        <td>寶貝睡眠窗口保底；爸妈可以在大電視電影模式輪流加班/追劇。</td>
+      </tr>
+    </table>
+    <div class="note">⚠️ 12 月桃園日間約 15–22°C、可能陰雨。公园行程已選「有遮蔭/軟墊」的款式；若遇大雨直接改 Day 2 頁的雨天備案，順序對調即可。</div>
+  </div>
+</div>
+
+<!-- ============ DAY 2 ============ -->
+<div class="panel" id="p1">
+  <div class="card">
+    <h2>Day 2：早午餐 ➜ 室內放電 ➜ 收假日 <span class="tag tag-blue">12/5 週六</span></h2>
+    <table>
+      <tr><th>時間</th><th>行程</th><th>說明</th></tr>
+      <tr>
+        <td class="time">08:30</td>
+        <td>起床、館內/外出早餐</td>
+        <td>和陽早餐為單點式；想省事可直接前往下一站吃早午餐。</td>
+      </tr>
+      <tr>
+        <td class="time">09:30</td>
+        <td>🧊 主推：Xpark 北部海洋雙館（室內水族館）</td>
+        <td>全室內、冷氣/暖氣無視天氣；企鵝、水母、觸摸池對 2 歲娃殺傷力極大。<b>週六務必事前線上訂票（10:00 早場）</b>，避開 11 點後人潮。館內動線推車可通行，約玩 1.5–2 小時正好。<span class="kmu">距住宿開車約 5 分鐘</span></td>
+      </tr>
+      <tr>
+        <td class="time">11:45</td>
+        <td>🍴 午餐 + 室內遊樂：IKEA 桃園店</td>
+        <td>Xpark ➜ IKEA 車程約 5 分鐘。<b>1 樓餐廳＋斯馬蘭兒童樂園（Småland）</b>：收費托玩（計時制，有工作人員看顧，2 歲可入），爸妈可以安心吃頓飯；餐廳有兒童餐與兒童椅。想省托玩費也可去同區<b>大全聯青埔店的決明子兒童遊戲室＋莫凡彼</b>（遊戲室小、一次限 6 人，記得先佔可看到遊戲區的座位）。</td>
+      </tr>
+      <tr>
+        <td class="time">14:00</td>
+        <td>🛝 加碼放電（視體力二擇一）</td>
+        <td>① <b>公15 文興公園</b>：2025 新改造，多功能滑梯＋軟墊區＋音樂遊具。<br>② <b>兒一公園</b>：多元滑梯、彈跳床、鞦韆、沙坑，2 歲友善度最高。<br>（都在青埔境內，車程 5–8 分鐘）</td>
+      </tr>
+      <tr>
+        <td class="time">15:00–15:30</td>
+        <td>🏠 賦歸</td>
+        <td>抓住寶貝午睡時段上車，高速公路 60–70 分鐘到家，不塞車尾巴。週六下午返程通常順。</td>
+      </tr>
+    </table>
+    <div class="note">💡 若 Xpark 訂不到早場：改 09:30 先去公七公園（彩色巨型溜滑梯）或橫山公園二訪 ➜ 11:30 IKEA 午餐＋托玩 ➜ 14:00 直接回家，把 Xpark 留給下次。</div>
+  </div>
+</div>
+
+<!-- ============ RESTAURANTS ============ -->
+<div class="panel" id="p2">
+  <div class="card">
+    <h2>🍼 親子餐廳評估總表（2 歲友善度）</h2>
+    <table>
+      <tr><th>餐廳</th><th>友善度</th><th>兒童配備</th><th>位置／車程</th><th>备注</th></tr>
+      <tr>
+        <td><b>FUWA 芙蘊小食料理</b><br><span class="kmu">日式小缽料理</span></td>
+        <td class="stars">★★★★★</td>
+        <td>木質遊戲區（2–6歲）、兒童餐無炸物少調味、兒童餐具＋食物剪＋圍兜、廁所尿布台</td>
+        <td>青埔境內・約 5 分鐘</td>
+        <td>遊戲區在座位旁可見；需脫鞋。本行程晚餐首選</td>
+      </tr>
+      <tr>
+        <td><b>勒芙131</b><br><span class="kmu">義大利麵・牛排</span></td>
+        <td class="stars">★★★★☆</td>
+        <td>兒童座椅、兒童餐具、尿布檯</td>
+        <td>青塘園旁・約 5 分鐘</td>
+        <td>配青塘園散步順路；麵包＋蘋果汁可安娃</td>
+      </tr>
+      <tr>
+        <td><b>超有肉涮涮屋 青埔店</b><br><span class="kmu">火鍋</span></td>
+        <td class="stars">★★★★☆</td>
+        <td>主動提供兒童座椅、協助收推車、一樓座位、桌距寬</td>
+        <td>兒童美術館附近・約 8 分鐘</td>
+        <td>火鍋注意熱湯動線；壽星加量活動可留意</td>
+      </tr>
+      <tr>
+        <td><b>哇嘎噠 WAGADA 早午餐</b></td>
+        <td class="stars">★★★☆☆</td>
+        <td>有兒童座椅（早期親子客回流經驗）</td>
+        <td>青埔七街・約 5 分鐘</td>
+        <td>適合 Day 2 早午餐備援</td>
+      </tr>
+      <tr>
+        <td><b>莫凡彼（大全聯青埔店）</b></td>
+        <td class="stars">★★★☆☆</td>
+        <td>決明子遊戲室（限6人）、兒童餐</td>
+        <td>高鐵站前東路一段1號・約 6 分鐘</td>
+        <td>⚠️ 遊戲區旁座位放不下兒童椅、店內無洗手台，注意動線取捨</td>
+      </tr>
+      <tr>
+        <td><b>IKEA 餐廳</b></td>
+        <td class="stars">★★★★☆</td>
+        <td>兒童餐、兒童椅、斯馬蘭托玩（計時收費、有人看顧）</td>
+        <td>青埔・約 5 分鐘</td>
+        <td>爸妈「安心吃飽」的最解；推車Friendly</td>
+      </tr>
+    </table>
+    <div class="note">🍜 保底方案：華泰名品城全室內餐饮街（有電梯、母嬰室），任何時刻都能fallback，不冒險。</div>
+  </div>
+</div>
+
+<!-- ============ RAIN PLAN ============ -->
+<div class="panel" id="p3">
+  <div class="card">
+    <h2>🌧 雨天／室內備案 <span class="tag tag-red">下雨就走這頁</span></h2>
+    <table>
+      <tr><th>地點</th><th>特色</th><th>2歲適玩度</th></tr>
+      <tr><td><b>Xpark 海洋雙館</b></td><td>室內水族館、虛實互動魚群、水母區</td><td>★★★★★（需先訂票，週二休館）</td></tr>
+      <tr><td><b>IKEA 斯馬蘭樂園</b></td><td>球池、电子遊樂、計時托玩</td><td>★★★★☆</td></tr>
+      <tr><td><b>老虎堡（大全聯青埔店）</b></td><td>整區室內兒童遊戲場：攀岩、球池、沙池、滾輪滑梯、幼幼超市積木區</td><td>★★★★★（幼幼區分齡，閉眼推）</td></tr>
+      <tr><td><b>華泰名品城</b></td><td>室內逛街＋餐飲＋母嬰室，雨備中樞</td><td>★★★★☆（推車全通）</td></tr>
+      <tr><td><b>橫山書法藝術館</b></td><td>展間 1–1.5 小時、全票100元、幼娃偏短</td><td>★★☆☆☆（當雨天過場用）</td></tr>
+    </table>
+    <h2 style="margin-top:18px;">☀️ 晴天公園清單（青埔境內，車程皆 ≤10 分鐘）</h2>
+    <table>
+      <tr><th>公園</th><th>亮點</th><th>2歲適玩度</th></tr>
+      <tr><td><b>橫山書法藝術公園（公一）</b></td><td>磨石子地景滑梯、涵管隧道、鳥巢鞦韆、沙坑、大片草坪可騎滑步車</td><td>★★★★★（主打）</td></tr>
+      <tr><td><b>兒一公園</b></td><td>2024 改造：多元滑梯、彈跳床、鞦韆、X型蹺蹺板、礫石沙坑</td><td>★★★★★</td></tr>
+      <tr><td><b>公15 文興公園</b></td><td>2025 改造：共融遊具、軟墊區跳遠跳格子、音樂遊具</td><td>★★★★☆</td></tr>
+      <tr><td><b>公七公園</b></td><td>彩色巨型溜滑梯、攀岩區、細沙沙坑</td><td>★★★★☆</td></tr>
+      <tr><td><b>青塘園生態公園</b></td><td>環湖步道看鳥，推車順，配勒芙131午餐</td><td>★★★☆☆（散步型）</td></tr>
+      <tr><td><b>公四公園</b></td><td>2026/9 剛完工，分齡遊具，新但人潮多</td><td>★★★★☆（可觀察維護狀況再決定）</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ============ CHECKLIST ============ -->
+<div class="panel" id="p4">
+  <div class="grid2">
+    <div class="card">
+      <h2>🧳 寶貝清單</h2>
+      <ul class="check">
+        <li>推車（DAY 2 Xpark/IKEA 都需要）</li>
+        <li>安全座椅（兩程高速必帶）</li>
+        <li>保暖外套＋帽子（12月桃園風大濕冷）</li>
+        <li>備用衣物 2 套、睡袋/小被</li>
+        <li>安撫玩具＋繪本（車程 1 小時保命）</li>
+        <li>零食、水壺、圍兜、食物剪</li>
+        <li>尿布＋濕紙巾＋尿布墊（餐廳尿布檯自備墊更安心）</li>
+        <li>常備藥：退熱藥、體溫計、腸胃藥</li>
+        <li>防滑襪／替換鞋（室內遊戲區常需脫鞋）</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>📋 行前動作</h2>
+      <ul class="check">
+        <li>和陽行館訂房確認（12/4 一晚，註明 18:00 後入住、需嬰兒床/浴缸可加註）</li>
+        <li><b>Xpark 線上訂 12/5 週六 10:00 場門票</b>（最關鍵，週六售罄率高）</li>
+        <li>FUWA 或勒芙131 訂位（週五晚餐建議先訂）</li>
+        <li>IKEA 斯馬蘭托玩規則現場確認（身高/年齡/計費）</li>
+        <li>導航存點：和陽行館＝大園區領航南路四段303號（A17領航站旁）</li>
+        <li>查出發當日台65/國3車況，必要時 11:45 提前上路</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card">
+    <h2>💰 預算抓估（供參考，實際以官網/現場為準）</h2>
+    <table>
+      <tr><th>項目</th><th>金額</th></tr>
+      <tr><td>和陽行館 一晚</td><td>依官網房型（官網顯示平日房型約 2,880 起）</td></tr>
+      <tr><td>Xpark 門票</td><td>全票約 450／幼童依官網優惠（2歲多半免費或折扣，購票時確認）</td></tr>
+      <tr><td>IKEA 斯馬蘭托玩</td><td>計時收費，約百元級／小時</td></tr>
+      <tr><td>餐費（4 餐）</td><td>約 2,500–3,500</td></tr>
+      <tr><td>油資＋過路費（來回）</td><td>約 600–800</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="footer">🗺 青埔親子兩日遊・2026-11-30 規劃｜營業時間與票價出發前請以各官方粉絲頁為準</div>
+</div>
+
+<script>
+function showTab(i){
+  document.querySelectorAll('.tab-btn').forEach((b,j)=>b.classList.toggle('active',i===j));
+  document.querySelectorAll('.panel').forEach((p,j)=>p.classList.toggle('active',i===j));
+}
+</script>
+</body>
+</html>
